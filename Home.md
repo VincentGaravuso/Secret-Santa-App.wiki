@@ -1,0 +1,2 @@
+This secret Santa app can add friends via your contacts or manually. Once all friends are added tap 'Generate and send' to send a random secret Santa to everyone added. Your friends will be notified who their assigned via text message.
+![MainPage](https://lh3.googleusercontent.com/dn6UxCEX8x5MCm9HZgt6l6EbRKkSlii-m9_w6avac4XWadl3GL8721RFcTaExp9K3dk=w1920-h949)![Manually Enter Page](https://lh3.googleusercontent.com/AdUCNl8MZ7IkyAYLCAbFd6BEWiC2rI_MBxYfPsMuoKsxuOrsucePRzLekPdgzMZ9oQ=w1920-h949)
